@@ -32,9 +32,19 @@ Los clientes valoran el pastel, pero también quieren personalizarlo, participar
 
 Las pruebas con usuarios reales mostraron que la solución era fácil de usar, simplificaba la elección de productos, generaba una conexión emocional más fuerte y motivaba la interacción en redes sociales.
 
+## Mi parte
+
+Fue un proyecto grupal de un semestre completo. Lideré el grupo e hice gran parte del trabajo:
+
+- **Trato con el cliente y el profesor:** tuve reuniones constantes con los dos para revisar cada detalle del proyecto.
+- **Investigación:** investigación previa, entrevistas y observaciones.
+- **Diseño:** prototipos de baja y alta fidelidad en Figma.
+- **Código:** desarrollo del prototipo web.
+- **Presentaciones:** preparé las de los avances.
+
 ## Hecho con
 
-`HTML` · `CSS` · `JavaScript` · `Prototipado de interfaces` · `Design Thinking`
+`HTML` · `CSS` · `JavaScript` · `Figma` · `Prototipado de interfaces` · `Design Thinking`
 
 ---
 
